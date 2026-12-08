@@ -68,7 +68,6 @@ ENVIO_API_TOKEN=your_key_here bun index.ts
 
 - [Track Polymarket Trades](https://github.com/enviodev/track-poly-trades) - lightweight script for Polymarket trade data
 - [Polymarket Indexer](https://github.com/enviodev/polymarket-indexer) - full HyperIndex indexer for Polymarket events
-- [Track Polymarket Trades blog post](https://docs.envio.dev/blog/track-polymarket-trades-hypersync) - step-by-step walkthrough of how to build Polymarket trade tracking with HyperSync
 
 ## Documentation
 
