@@ -2,7 +2,7 @@
 
 import blessed from "blessed";
 import { parseArgs } from "./cli";
-import { loadStoredApiKey, saveApiKey, setApiToken } from "./config";
+import { ENVIO_API_TOKEN, loadStoredApiKey, saveApiKey, setApiToken } from "./config";
 import { initializeHyperSync, getClient, getDecoder } from "./hypersync";
 import { createStartupPrompt } from "./ui/startup";
 
@@ -43,8 +43,8 @@ const initializeApp = async () => {
   // Parse CLI args early for later use
   const cliArgs = parseArgs(process.argv.slice(2));
 
-  // Try to load existing API key
-  let apiKey = loadStoredApiKey();
+  // ENVIO_API_TOKEN from the environment wins over the key saved on first run
+  let apiKey = ENVIO_API_TOKEN ?? loadStoredApiKey();
 
   const processApiKey = async (providedKey: string) => {
     const trimmed = providedKey.trim();
