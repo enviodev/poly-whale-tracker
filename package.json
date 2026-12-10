@@ -1,6 +1,6 @@
 {
   "name": "poly-whales",
-  "version": "0.0.5",
+  "version": "1.0.1",
   "type": "module",
   "scripts": {
     "start": "bun src/index.ts",

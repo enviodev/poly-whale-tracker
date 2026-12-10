@@ -19,31 +19,26 @@ A terminal UI (TUI) that shows large BUY trades on Polymarket in real-time, powe
 
 ## Prerequisites
 
-- [Bun](https://bun.sh)
+- Node.js, or [Bun](https://bun.sh) to run from source
 - An Envio API token ([get one here](https://docs.envio.dev/docs/HyperSync/api-tokens))
-
-## Install
-
-```bash
-cd TUI
-bun install
-```
 
 ## Run
 
 ```bash
 # First run - prompts for API key and saves to ~/.hypersync/.env
-bun index.ts
+npx poly-whales
 
 # With a custom threshold (only show trades above $500)
-bun index.ts -t 500
+npx poly-whales -t 500
 
 # With threshold and address filter
-bun index.ts -t 500 -a "0xabc...,0xdef..."
+npx poly-whales -t 500 -a "0xabc...,0xdef..."
 
 # Pre-set API key via environment variable
-ENVIO_API_TOKEN=your_key_here bun index.ts
+ENVIO_API_TOKEN=your_key_here npx poly-whales
 ```
+
+From source: `bun install`, then `bun src/index.ts` with the same flags.
 
 ## CLI Flags
 
